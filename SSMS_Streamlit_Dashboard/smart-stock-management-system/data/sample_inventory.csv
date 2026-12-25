@@ -1,6 +1,0 @@
-SKU_ID,Product_Name,Category_Number,Current_Stock,Daily_Sales_Avg,Lead_Time_Days,Unit_Cost,Selling_Price,Supplier_Name
-HOOP001,Statement Hoops,3,20,2,10,180,399,Sample Supplier
-STAR001,Star Charms,4,15,3,7,90,249,Sample Supplier
-PEARL01,Pearl Bows,5,18,1,5,110,299,Sample Supplier
-NEON001,Neon Hoops,9,25,2,7,80,229,Sample Supplier
-EXP001,Experimental Earrings,10,12,0.5,10,150,349,Sample Supplier
